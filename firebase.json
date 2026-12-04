@@ -5,7 +5,9 @@
       "**/.*",
       "**/.*/**",
       "firebase.json",
-      "wrangler.jsonc"
+      "wrangler.jsonc",
+      "build.js",
+      "build.test.js"
     ]
   }
 }

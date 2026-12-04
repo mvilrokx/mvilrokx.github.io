@@ -2,3 +2,5 @@
 .*
 firebase.json
 wrangler.jsonc
+build.js
+build.test.js
