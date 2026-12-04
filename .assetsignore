@@ -1,0 +1,4 @@
+# The whole repo root is the assets directory, so keep repo internals and config off the site.
+.*
+firebase.json
+wrangler.jsonc
