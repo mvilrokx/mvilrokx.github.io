@@ -3,3 +3,6 @@
 
 # Wrangler local dev state
 .wrangler/
+
+# Firebase deploy cache
+.firebase/
