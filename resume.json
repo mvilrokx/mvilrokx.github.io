@@ -17,6 +17,11 @@
     },
     "profiles": [
       {
+        "network": "LinkedIn",
+        "username": "markvilrokx",
+        "url": "https://www.linkedin.com/in/markvilrokx/"
+      },
+      {
         "network": "Twitter",
         "username": "mvilrokx",
         "url": "https://twitter.com/mvilrokx"
@@ -135,20 +140,36 @@
   ],
   "skills": [
     {
-      "name": "Agentic AI/GenAI Infrastructure/LLM Integration",
-      "level": "9/10"
+      "name": "AI",
+      "keywords": [
+        "Agentic AI",
+        "GenAI infrastructure",
+        "LLM integration"
+      ]
     },
     {
-      "name": "Cloud Platform Architecture/Micro Services",
-      "level": "9/10"
+      "name": "Cloud",
+      "keywords": [
+        "Platform architecture",
+        "Micro services",
+        "Analytics"
+      ]
     },
     {
-      "name": "GraphQL/REST APIs/Authentication",
-      "level": "8/10"
+      "name": "APIs",
+      "keywords": [
+        "GraphQL",
+        "REST",
+        "Authentication"
+      ]
     },
     {
-      "name": "JavaScript/Node/Micro Frontends",
-      "level": "8/10"
+      "name": "Frontend",
+      "keywords": [
+        "JavaScript",
+        "Node",
+        "Micro frontends"
+      ]
     }
   ],
   "languages": [
