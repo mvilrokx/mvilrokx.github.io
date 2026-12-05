@@ -2,7 +2,7 @@
   "$schema": "https://raw.githubusercontent.com/jsonresume/resume-schema/master/schema.json",
   "basics": {
     "name": "Mark Vilrokx",
-    "label": "Senior Architect",
+    "label": "Distinguished Technologist",
     "image": "img/mugshot.jpeg",
     "email": "mark@vilrokx.com",
     "phone": "650-740-9627",
@@ -30,19 +30,47 @@
   },
   "work": [
     {
+      "name": "Hewlett Packard Enterprise",
+      "location": "San Jose, California, United States",
+      "position": "Distinguished Technologist",
+      "startDate": "2025-11",
+      "summary": "GreenLake Copilot & Agentic AI (2024–Present)",
+      "highlights": [
+        "Spearheaded the architecture and launch of HPE’s first agentic AI solution, GreenLake Copilot, delivering production-ready agentic workflows to 5,000 enterprise customers in under nine months.",
+        "Designed novel, secure GenAI infrastructure enabling cross-region inference, prompt routing, vendor-agnostic LLM integrations, and schema-based data protection.",
+        "Conceived and implemented open, configuration-driven service discovery protocols adopted into industry standards (e.g., Model Context Protocol).",
+        "Guided senior management on strategic platform and LLM selection, using data-driven evaluations to influence business direction and vendor negotiations."
+      ]
+    },
+    {
+      "name": "Hewlett Packard Enterprise",
+      "position": "Senior Architect",
+      "startDate": "2018-08",
+      "endDate": "2025-11",
+      "summary": "GreenLake Platform & Analytics (2022–Present) and InfoSight Architect & Platform Evolution (2018–2023)",
+      "highlights": [
+        "Architected Platform Analytics (PA), enabling platform-wide business intelligence and real-time analytics across HPE’s cloud ecosystem.",
+        "Established the deployment and onboarding system (ADS), reducing new application onboarding times from weeks to minutes.",
+        "Led collaborative initiatives between cloud engineering, QA, SRE, and data teams to deliver scalable, production-grade solutions including PA, the Sustainability Insight Center (SIC), and seamless integration with GreenLake Intelligence.",
+        "Transformed InfoSight from a standalone analytics application into a scalable, unified platform supporting 235,000+ devices.",
+        "Implemented micro frontends architecture, a robust GraphQL schema-aware authorization framework, and observability improvements, leading to 99.99% uptime and streamlined multi-product integration.",
+        "Migrated InfoSight to modern authentication with zero downtime for 100,000+ customers."
+      ]
+    },
+    {
       "name": "Oracle USA",
       "position": "Senior Architect",
       "startDate": "2014-06",
       "endDate": "2018-04",
       "summary": "Senior Architect in the User Experience's Emerging Technologies team, researching emerging technologies and designing solutions to evaluate their impact on the user experience and roll them into product. Mostly focussing on JavaScript technologies, IoT and Developer Experience.",
       "highlights": [
-        "Designing and building a platform agnostic CSS Architecture inspired by OOCSS, reducing the size of our CSS by 95% without losing any functionality, yet adding features like 'extreme' theming abilities, smooth CSS animations, responsiveness and a tool chain for developers to integrate into their workflow.",
-        "Leading Lab Tours through our Emerging Technology lab for executives of prospective and existing high profile customers, affecting $55 mil. worth of sales.",
-        "Designing and building a solution to replace the PNGs used in all Oracle Cloud Applications with SVGs to facilitate high resolution devices, reducing the number of icons 10-fold, yet offering a much more flexible styling solutions and a tool chain for designers to integrate into their workflow.",
-        "Designing and building a Robotic Process Automation (RPA) architecture, available across all our Cloud applications, enabling users to create templates for batch entry of expenses and other FIN data into our Apps, significantly reducing data entry times",
-        "Managing and architecting a complete end-to-end solution of an IoT implementation in a micro brewery, from requirement gathering, sensor selection and installation to data gathering, filtering, enrichment and analytics using multiple Oracle Public Cloud services (IoT Cloud Service, Database Cloud Service, Developer Cloud Service, Application Container Cloud Service) which is now used as an example to demonstrate Oracle IoT Cloud capabilities across the world",
-        "Speaking at Oracle Open World, JavaOne, KScope, Maker Faire and other events",
-        "Writing a guide on Modern Javascript development"
+        "Designed and built a platform agnostic CSS Architecture inspired by OOCSS, reducing the size of our CSS by 95% without losing functionality, yet adding features like 'extreme' theming abilities, smooth CSS animations, responsiveness and a tool chain for developers to integrate into their workflow",
+        "Designed and built a solution to replace the PNGs used in all Oracle Cloud Applications with SVGs to facilitate high resolution devices, reducing the number of icons 10-fold, yet offering a more flexible styling solutions and a tool chain for designers to integrate into their workflow",
+        "Designed and built a Robotic Process Automation (RPA) architecture, available across all Oracle Cloud applications, enabling users to create templates for batch entry of expenses and other FIN data into our Apps, significantly reducing data entry times",
+        "Led Emerging Technology Lab Tours for executives of prospective and existing high profile customers, resulting in $55 mil. worth of sales",
+        "Managed and architected a complete end-to-end solution of an IoT implementation in a micro brewery, from requirement gathering, sensor selection and installation to data gathering, filtering, enrichment and analytics using multiple Oracle Public Cloud services (IoT Cloud Service, Database Cloud Service, Developer Cloud Service, Application Container Cloud Service) which is now used as an example to demonstrate Oracle Public Cloud capabilities across the world",
+        "Presented at Oracle Open World, JavaOne, KScope, Maker Faire and other events",
+        "Developed a guide on Modern Javascript development"
       ]
     },
     {
@@ -50,13 +78,13 @@
       "position": "User Experience Architect",
       "startDate": "2012-03",
       "endDate": "2014-06",
-      "summary": "UX Architect in the Oracle Applications User Experience team, designing and building applications and tools using Rapid Application Development techniques and the latest web technologies.\n\nIntroducing these tools and techniques to the UX team to accelerate the go-to-market/product time of their designs.\n\nBringing UX designs \"to life\" by connecting them to the services provided by the Application dev teams.\n\nImproving the UX of our Enterprise applications by introducing Natural Language capabilities to them, applying Machine Learning algorithms to improve semantic knowledge etc.",
+      "summary": "UX Architect in the Oracle Applications User Experience team, designing and building applications and tools using Rapid Application Development techniques and the latest web technologies. Introducing these tools and techniques to the UX team to accelerate the go-to-market/product time of their designs.\n\nBringing UX designs \"to life\" by connecting them to the services provided by the Application dev teams.\n\nImproving the UX of our Enterprise applications by introducing Natural Language capabilities to them, applying Machine Learning algorithms to improve semantic knowledge etc.",
       "highlights": [
-        "Designing and building a bootstrap tool for Oracle's SPA JavaScript framework (JET) after getting frustrated with the \"Quick Start Guide\", reducing the time it took to get an application up and running from half a day to less than 5 seconds, including a development server with live reload capabilities (think create-react-app).",
-        "Designing a REST API Orchestration Layer that allowed Front End Developers to create the APIs they needed from the APIs the Back End teams provided (think GraphQL). The tool allows Front End developers to limit the rows and columns returned from the backend, combine multiple REST calls into 1 and customize the shape of the returned JSON, resulting in greatly reduced dependencies between these teams.",
-        "Assembling a cross-company team to build a voice driven, mobile application where we went from concept to product (https://itunes.apple.com/us/app/oracle-voice/id900712188?mt=8) in less than 9 months, unheard of at Oracle.",
-        "Designing and building an application that automatically generates videos, purely from data, including narration in 15 languages, which can tell the story of the data, rather than just laying it out in a static report.",
-        "Winner of several hackathons"
+        "Designed and built a bootstrap tool for Oracle's SPA JavaScript framework (JET), replacing the \"Quick Start Guide\", reducing the time it took to get an application up and running from half a day to less than 5 seconds, including a development server with live reload capabilities (think create-react-app).",
+        "Designed a REST API Orchestration Layer that allowed Front End Developers to create the APIs they needed from the APIs the Back End teams provided (think GraphQL). The tool allows Front End developers to limit the rows and columns returned from the backend, combine multiple REST calls into 1 and customize the shape of the returned JSON, resulting in greatly reduced dependencies between these teams.",
+        "Assembled a cross-company team to build a voice driven, mobile application where we went from concept to product in less than 9 months",
+        "Designed and built an application that automatically generates data-driven videos, including narration in 15 languages.",
+        "Winner of multiple hackathons"
       ]
     },
     {
@@ -161,6 +189,10 @@
     {
       "name": "Video storytelling based on conditions determined from a business object",
       "url": "https://patents.google.com/patent/US9847101B2"
+    },
+    {
+      "name": "System and method for extracting website characteristics",
+      "url": "https://patents.google.com/patent/US10984166B2"
     }
   ]
 }
