@@ -7,7 +7,7 @@
     "email": "mark@vilrokx.com",
     "phone": "650-740-9627",
     "url": "http://vilrokx.com",
-    "summary": "I design and ship agentic AI for the enterprise. At Hewlett Packard Enterprise I led the architecture of GreenLake Copilot, HPE's first agentic AI solution, launching it to 5,000 enterprise customers in under nine months.\n\nI also designed the infrastructure behind it: cross-region inference, prompt routing, vendor-agnostic LLM integrations and schema-based data protection, plus open service discovery protocols adopted into industry standards such as the Model Context Protocol.\n\nThis builds on a decade of making enterprise software easier to talk to: natural-language features and a voice-driven mobile app at Oracle, then robotic process automation, well before today's agents.\n\n30+ years of building enterprise applications and cloud platforms, hands-on across the full stack, with six patents.",
+    "summary": "I design and ship agentic AI for the enterprise. At Hewlett Packard Enterprise I led the architecture of GreenLake Copilot, HPE's first agentic AI solution, launching it to 5,000 enterprise customers in under nine months.\n\nI also designed the infrastructure behind it: cross-region inference, prompt routing, vendor-agnostic LLM integrations and schema-based data protection, plus open service discovery protocols adopted into industry standards such as the Model Context Protocol. I have also designed and implemented Agent2Agent (A2A) protocol servers and clients.\n\nThis builds on a decade of making enterprise software easier to talk to: natural-language features and a voice-driven mobile app at Oracle, then robotic process automation, well before today's agents.\n\n30+ years of building enterprise applications and cloud platforms, hands-on across the full stack, with six patents.",
     "location": {
       "address": "2815 Sunset Ter.",
       "postalCode": "94403",
@@ -39,6 +39,7 @@
         "Spearheaded the architecture and launch of HPE’s first agentic AI solution, GreenLake Copilot, delivering production-ready agentic workflows to 5,000 enterprise customers in under nine months.",
         "Designed novel, secure GenAI infrastructure enabling cross-region inference, prompt routing, vendor-agnostic LLM integrations, and schema-based data protection.",
         "Conceived and implemented open, configuration-driven service discovery protocols adopted into industry standards (e.g., Model Context Protocol).",
+        "Designed and implemented Agent2Agent (A2A) protocol servers and clients.",
         "Guided senior management on strategic platform and LLM selection, using data-driven evaluations to influence business direction and vendor negotiations."
       ]
     },
@@ -139,6 +140,7 @@
       "keywords": [
         "Agentic workflows",
         "Model Context Protocol",
+        "Agent2Agent (A2A) protocol",
         "Tool and service discovery"
       ]
     },
