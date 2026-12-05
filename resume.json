@@ -37,7 +37,7 @@
       "summary": "GreenLake Copilot & Agentic AI (2024–Present)",
       "highlights": [
         "Spearheaded the architecture and launch of HPE’s first agentic AI solution, GreenLake Copilot, delivering production-ready agentic workflows to 5,000 enterprise customers in under nine months.",
-        "Designed novel, secure GenAI infrastructure enabling cross-region inference, prompt routing, vendor-agnostic LLM integrations, and schema-based data protection.",
+        "Designed novel, secure agentic AI infrastructure enabling cross-region inference, prompt routing, vendor-agnostic LLM integrations, and schema-based data protection.",
         "Conceived and implemented open, configuration-driven service discovery protocols adopted into industry standards (e.g., Model Context Protocol).",
         "Designed and implemented Agent2Agent (A2A) protocol servers and clients.",
         "Guided senior management on strategic platform and LLM selection, using data-driven evaluations to influence business direction and vendor negotiations."
@@ -145,7 +145,7 @@
       ]
     },
     {
-      "name": "GenAI infrastructure",
+      "name": "Agentic AI infrastructure",
       "keywords": [
         "Prompt routing",
         "Cross-region inference",
