@@ -135,20 +135,20 @@
   ],
   "skills": [
     {
-      "name": "JavaScript (ES6)/Node",
+      "name": "Agentic AI/GenAI Infrastructure/LLM Integration",
       "level": "9/10"
     },
     {
-      "name": "CSS/PostCSS/SASS",
+      "name": "Cloud Platform Architecture/Micro Services",
+      "level": "9/10"
+    },
+    {
+      "name": "GraphQL/REST APIs/Authentication",
       "level": "8/10"
     },
     {
-      "name": "REST API/Micro Services/Cloud Applications Architecture",
+      "name": "JavaScript/Node/Micro Frontends",
       "level": "8/10"
-    },
-    {
-      "name": "IoT Cloud Architecture/Firmware",
-      "level": "7/10"
     }
   ],
   "languages": [
