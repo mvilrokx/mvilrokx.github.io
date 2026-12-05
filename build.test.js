@@ -77,10 +77,10 @@ test('shows job summaries and highlights', () => {
   assert.match(html, /<li>Built "the" engine<\/li>/);
 });
 
-test('shows the four most recent jobs in full and collapses older ones', () => {
-  assert.equal(html.match(/<details/g).length, 1);
-  const collapsed = html.split('<details')[1].split('</details>')[0];
-  assert.match(collapsed, /Intern/);
+test('shows the two most recent jobs in full and collapses older ones', () => {
+  assert.equal(html.match(/<details/g).length, 3);
+  const firstCollapsed = html.split('<details')[1].split('</details>')[0];
+  assert.match(firstCollapsed, /Engineer<\/h3>|Engineer <span/);
 });
 
 test('shows education, skills and patents', () => {

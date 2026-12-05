@@ -5,7 +5,7 @@ const path = require('node:path');
 const MONTHS = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
 const LANGUAGE_ABILITIES = ['Listening', 'Speaking', 'Reading', 'Writing'];
 // Jobs after this many are collapsed to one line that opens on click.
-const JOBS_SHOWN_IN_FULL = 4;
+const JOBS_SHOWN_IN_FULL = 2;
 
 function escape(text) {
   return String(text).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
